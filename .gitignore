@@ -1,0 +1,5 @@
+.env
+sent_emails.log
+__pycache__/
+*.pyc
+drafts/
